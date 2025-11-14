@@ -1,0 +1,171 @@
+/* 🌐 Overall Layout */
+.user-dashboard {
+  background: linear-gradient(135deg, #e6f0ff 0%, #f9fbff 100%);
+  font-family: "Poppins", "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #1a1a1a;
+  overflow: hidden;
+}
+
+/* 🧭 Fixed Header */
+.user-dashboard-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 75px;
+  background-color: #0f62fe;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 50px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  z-index: 10;
+}
+
+.user-dashboard-header h2 {
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.logout-btn {
+  background-color: #ffffff;
+  color: #0f62fe;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 20px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #dce6ff;
+  color: #0037b3;
+}
+
+/* 📋 Scrollable Content Area */
+.user-dashboard-content {
+  margin-top: 95px; /* below fixed header */
+  padding: 20px 0 50px;
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow-y: auto;
+}
+
+/* 📦 Section Cards */
+section {
+  width: 100%;
+  max-width: 1100px;
+  background: white;
+  border-radius: 14px;
+  margin: 20px 0;
+  padding: 30px 35px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border-top: 5px solid #0f62fe;
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+section:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+section h3 {
+  color: #0f62fe;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 18px;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 8px;
+}
+
+/* 📋 Doctor / Patient / Schedule Cards */
+.info-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.info-item {
+  background: #f5f8ff;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 15px;
+  color: #333;
+  transition: background 0.2s ease;
+}
+
+.info-item:hover {
+  background: #e1ebff;
+}
+
+/* 🧾 Empty Message */
+.empty-text {
+  font-size: 15px;
+  color: #555;
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+/* 🌍 Scrollbar Style */
+.user-dashboard-content::-webkit-scrollbar {
+  width: 8px;
+}
+
+.user-dashboard-content::-webkit-scrollbar-thumb {
+  background-color: #a7b8ff;
+  border-radius: 4px;
+}
+
+.user-dashboard-content::-webkit-scrollbar-thumb:hover {
+  background-color: #0f62fe;
+}
+
+/* 📱 Responsive Design */
+@media (max-width: 768px) {
+  .user-dashboard-header {
+    padding: 0 25px;
+    height: 65px;
+  }
+
+  .user-dashboard-header h2 {
+    font-size: 20px;
+  }
+
+  section {
+    width: 95%;
+    padding: 20px;
+  }
+
+  .logout-btn {
+    padding: 8px 15px;
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 992px) {
+  .user-dashboard-content {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  section {
+    flex: 1 1 45%; 
+    max-width: 600px;
+  }
+}

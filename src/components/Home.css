@@ -1,0 +1,118 @@
+/* ==== Reset & Base ==== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body, html {
+  height: 100%;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #e8f0ff, #f9fbff);
+}
+
+/* ==== Home Layout ==== */
+.home-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+}
+
+.home-card {
+  background: white;
+  padding: 50px 60px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  width: 90%;
+  max-width: 480px;
+  text-align: center;
+  animation: fadeIn 0.7s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==== Text ==== */
+.home-card h1 {
+  font-size: 28px;
+  color: #0f62fe;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  color: #6b7280;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+/* ==== Buttons ==== */
+.home-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+button {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+.admin-btn {
+  background-color: #0f62fe;
+}
+.admin-btn:hover {
+  background-color: #0043ce;
+}
+
+.user-btn {
+  background-color: #00b386;
+}
+.user-btn:hover {
+  background-color: #008d68;
+}
+
+/* ==== Auth Links ==== */
+.auth-links {
+  font-size: 14px;
+  color: #444;
+}
+
+.auth-links a {
+  color: #0f62fe;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-links a:hover {
+  text-decoration: underline;
+}
+
+/* ==== Responsive ==== */
+@media (max-width: 480px) {
+  .home-card {
+    padding: 40px 25px;
+  }
+
+  .home-card h1 {
+    font-size: 22px;
+  }
+
+  button {
+    width: 100%;
+  }
+}
